@@ -13,7 +13,7 @@ file(TO_CMAKE_PATH "${CMAKE_TOOLCHAIN_FILE}" ARC_ANDROID_TOOLCHAIN_FILE)
 file(TO_CMAKE_PATH "${ANDROID_NDK}" ARC_ANDROID_NDK_PATH)
 
 # mbedTLS: the TLS backend (far simpler to cross-compile than OpenSSL).
-set(MBEDTLS_VERSION "3.6.2")
+set(MBEDTLS_VERSION "3.6.5")
 set(MBEDTLS_URL "https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-${MBEDTLS_VERSION}/mbedtls-${MBEDTLS_VERSION}.tar.bz2")
 set(MBEDTLS_INSTALL_DIR "${CMAKE_CURRENT_BINARY_DIR}/mbedtls-install")
 
